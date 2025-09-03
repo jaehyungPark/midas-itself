@@ -1,6 +1,9 @@
 """Compute depth maps for images in the input folder.
 """
 import os
+# ivlab 5090
+os.environ['CUDA_VISIBLE_DEVICES'] = '1'
+
 import glob
 import torch
 import utils

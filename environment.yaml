@@ -1,4 +1,4 @@
-name: midas-py310
+name: midas
 channels:
   - pytorch
   - defaults

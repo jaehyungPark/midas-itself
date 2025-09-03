@@ -1,0 +1,19 @@
+name: midas_5090
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=1.23.4
+  - pip:
+      - opencv-python==4.6.0.66
+      - imutils==0.5.4
+      - timm==0.6.12
+      - einops==0.6.0
+
+## Do
+# conda env create -f environment_5090.yaml
+# conda activate midas_5090
+
+## 그 다음, PyTorch + cu128 (공식 휠) 설치
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
